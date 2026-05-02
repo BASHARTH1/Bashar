@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bashar Thamer Almashhadany — Software Engineer</title>
+<meta name="description" content="Bashar Thamer Almashhadany — Software Engineer specializing in AI, web development, and cloud at Gulf University." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Animated 3D background canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Animated gradient orbs -->
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav class="glass-nav">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <span class="logo-mark">B</span>
+      <span class="logo-text">Bashar.dev</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <button class="nav-burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <div class="hero-badge glass">
+      <span class="pulse-dot"></span>
+      Available for opportunities
+    </div>
+    <h1 class="hero-title">
+      <span class="line">Software</span>
+      <span class="line gradient-text">Engineer</span>
+      <span class="line subtle">crafting AI &amp; Web</span>
+    </h1>
+    <p class="hero-sub">
+      Hi, I'm <strong>Bashar Thamer Almashhadany</strong> — a Computer Engineer building
+      AI-powered platforms, modern websites, and cloud-optimized systems at
+      <span class="accent">Gulf University</span>.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">
+        <span>View Projects</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-ghost glass">Get in touch</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat glass-card">
+        <div class="stat-num" data-count="2">0</div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+      <div class="stat glass-card">
+        <div class="stat-num" data-count="9">0</div>
+        <div class="stat-label">Live Projects</div>
+      </div>
+      <div class="stat glass-card">
+        <div class="stat-num" data-count="5">0</div>
+        <div class="stat-label">HCIA Certs</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="mouse"><div class="wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-header">
+    <span class="eyebrow">01 — About</span>
+    <h2 class="section-title">Engineering experiences <em>that feel effortless.</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="glass-card about-bio">
+      <h3>Who I am</h3>
+      <p>
+        I'm a Bahraini Computer Engineer with a B.Sc. from the
+        <strong>University of Bahrain</strong> and currently pursuing a
+        <strong>Master in Business Administration — Minor in Digital Transformation</strong>
+        at Gulf University. I work as a Software Engineer in the Digital
+        Transformation Center, where I ship AI tools, websites, and cloud-optimized
+        systems used by thousands of students and staff.
+      </p>
+      <p>
+        I love bridging engineering with real impact — from building smart
+        digital platforms and professional websites to improving the systems
+        behind university operations.
+      </p>
+    </div>
+
+    <div class="glass-card about-edu">
+      <h3>Education</h3>
+      <div class="timeline-item">
+        <div class="t-dot"></div>
+        <div class="t-period">2026 — Present</div>
+        <div class="t-title">Master in Business Administration</div>
+        <div class="t-org">Minor in Digital Transformation · Gulf University</div>
+      </div>
+      <div class="timeline-item">
+        <div class="t-dot"></div>
+        <div class="t-period">2019 — 2024</div>
+        <div class="t-title">B.Sc. Computer Engineering</div>
+        <div class="t-org">University of Bahrain</div>
+      </div>
+    </div>
+
+    <div class="glass-card about-meta">
+      <div class="meta-row">
+        <span class="meta-label">Location</span>
+        <span class="meta-value">Bahrain</span>
+      </div>
+      <div class="meta-row">
+        <span class="meta-label">Languages</span>
+        <span class="meta-value">Arabic · English</span>
+      </div>
+      <div class="meta-row">
+        <span class="meta-label">Focus</span>
+        <span class="meta-value">AI · Web · Cloud</span>
+      </div>
+      <div class="meta-row">
+        <span class="meta-label">Status</span>
+        <span class="meta-value"><span class="dot-live"></span>Open to work</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="section-header">
+    <span class="eyebrow">02 — Experience</span>
+    <h2 class="section-title">A track record of <em>shipping.</em></h2>
+  </div>
+
+  <div class="experience-list">
+    <article class="exp-card glass-card tilt">
+      <div class="exp-head">
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="exp-org">Gulf University · Digital Transformation Center</p>
+        </div>
+        <span class="exp-period">11/2024 — Present</span>
+      </div>
+      <ul class="exp-list">
+        <li>Developed AI-based websites and tools that support university operations.</li>
+        <li>Built a CMS system from scratch to enhance staff and student experience.</li>
+        <li>Designed and developed multiple official websites for the university.</li>
+        <li>Improved system reliability and security via cloud optimization &amp; structured deployment.</li>
+        <li>Supported &amp; enhanced LMS, CMS, and SIS systems.</li>
+        <li>Managed event tech — vMix, OBS, presentation screens, and sound.</li>
+      </ul>
+    </article>
+
+    <article class="exp-card glass-card tilt">
+      <div class="exp-head">
+        <div>
+          <h3>Programming &amp; Computer Teacher</h3>
+          <p class="exp-org">Ibn Khuldoon National School · IT Department</p>
+        </div>
+        <span class="exp-period">05/2024 — 10/2024</span>
+      </div>
+      <ul class="exp-list">
+        <li>Delivered intensive programming and computer lessons to students.</li>
+        <li>Taught core programming concepts, computer skills, and IT applications.</li>
+        <li>Prepared learning materials, exercises, and hands-on activities.</li>
+        <li>Mentored students through coding logic and problem-solving.</li>
+      </ul>
+    </article>
+
+    <article class="exp-card glass-card tilt">
+      <div class="exp-head">
+        <div>
+          <h3>IT Support</h3>
+          <p class="exp-org">Kingdom University · IT Department</p>
+        </div>
+        <span class="exp-period">03/2024 — 05/2024</span>
+      </div>
+      <ul class="exp-list">
+        <li>Provided technical support for computers, printers, and network issues.</li>
+        <li>Installed and configured software, hardware, and operating systems.</li>
+        <li>Supported classrooms by setting up projectors, screens, and PCs.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-header">
+    <span class="eyebrow">03 — Selected Work</span>
+    <h2 class="section-title">Projects with <em>real impact.</em></h2>
+  </div>
+
+  <div class="projects-grid">
+    <a href="https://cms.gulfuniversity.edu.bh/" target="_blank" rel="noopener" class="project-card glass-card tilt featured">
+      <div class="project-tag flagship">⭐ Flagship Project</div>
+      <div class="project-shape">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Gulf University CMS — Built From Scratch</h3>
+      <p>Architected and developed a full content management system from the ground up, powering university websites and giving staff full control over content, media, and workflows.</p>
+      <div class="project-foot">
+        <span class="award-pill">Built From Scratch</span>
+        <span class="link-ext">cms.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://ask.gulfuniversity.edu.bh" target="_blank" rel="noopener" class="project-card glass-card tilt featured">
+      <div class="project-tag">🏆 Award winning</div>
+      <div class="project-shape">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Maryam — AI Agent for Gulf University</h3>
+      <p>AI-powered virtual assistant supporting students and staff across the university.</p>
+      <div class="project-foot">
+        <span class="award-pill">Bahrain Digital Content Award</span>
+        <span class="link-ext">ask.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://gulfuniversity.edu.bh" target="_blank" rel="noopener" class="project-card glass-card tilt featured">
+      <div class="project-tag">🏆 Award winning</div>
+      <div class="project-shape alt">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Gulf University — Main Website Improvement</h3>
+      <p>Enhanced performance, UI/UX, and overall functionality of the official website.</p>
+      <div class="project-foot">
+        <span class="award-pill">eGovernment Excellence — Best Website</span>
+        <span class="link-ext">gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://sdg.gulfuniversity.edu.bh" target="_blank" rel="noopener" class="project-card glass-card tilt">
+      <div class="project-shape">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>SDG Monitor System</h3>
+      <p>Tracks and reports the university's progress on the UN Sustainable Development Goals.</p>
+      <div class="project-foot">
+        <span class="link-ext">sdg.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://rashid.gulfuniversity.edu.bh" target="_blank" rel="noopener" class="project-card glass-card tilt">
+      <div class="project-shape alt">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Rashid — AI Agent for Ministry of Housing</h3>
+      <p>Demo AI-powered virtual assistant designed to support citizens with housing services.</p>
+      <div class="project-foot">
+        <span class="link-ext">rashid.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://main.barbarcharity.org/ar/" target="_blank" rel="noopener" class="project-card glass-card tilt">
+      <div class="project-shape">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Barbar Charity Website</h3>
+      <p>Full website designed and developed as part of community charity work.</p>
+      <div class="project-foot">
+        <span class="link-ext">main.barbarcharity.org →</span>
+      </div>
+    </a>
+
+    <a href="http://alumni.gulfuniversity.edu.bh/" target="_blank" rel="noopener" class="project-card glass-card tilt">
+      <div class="project-shape">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Gulf University Alumni Portal</h3>
+      <p>Designed and developed the official alumni platform connecting graduates with the university community.</p>
+      <div class="project-foot">
+        <span class="link-ext">alumni.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <a href="https://qms.gulfuniversity.edu.bh/" target="_blank" rel="noopener" class="project-card glass-card tilt">
+      <div class="project-shape alt">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Online Queue Management System</h3>
+      <p>Built a real-time queue management platform to streamline student and visitor service flow across university departments.</p>
+      <div class="project-foot">
+        <span class="link-ext">qms.gulfuniversity.edu.bh →</span>
+      </div>
+    </a>
+
+    <div class="project-card glass-card tilt">
+      <div class="project-shape alt">
+        <div class="shape-inner"></div>
+      </div>
+      <h3>Cloud Infrastructure Optimization</h3>
+      <p>Enhanced server performance, ensured international security &amp; service-quality compliance, improved uptime.</p>
+      <div class="project-foot">
+        <span class="link-ext">Internal Project</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="section-header">
+    <span class="eyebrow">04 — Toolkit</span>
+    <h2 class="section-title">Tools I use to <em>build.</em></h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="glass-card skill-block">
+      <div class="skill-head">
+        <div class="skill-icon">{ }</div>
+        <h3>Languages</h3>
+      </div>
+      <div class="chips">
+        <span class="chip">Python</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">PHP</span>
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">SQL</span>
+      </div>
+    </div>
+
+    <div class="glass-card skill-block">
+      <div class="skill-head">
+        <div class="skill-icon">⚛</div>
+        <h3>Frameworks</h3>
+      </div>
+      <div class="chips">
+        <span class="chip">React</span>
+        <span class="chip">Angular</span>
+        <span class="chip">jQuery</span>
+        <span class="chip">WordPress</span>
+        <span class="chip">REST APIs</span>
+        <span class="chip">JSON</span>
+      </div>
+    </div>
+
+    <div class="glass-card skill-block">
+      <div class="skill-head">
+        <div class="skill-icon">✦</div>
+        <h3>AI &amp; Cloud</h3>
+      </div>
+      <div class="chips">
+        <span class="chip">AI Integration</span>
+        <span class="chip">Agent Bots</span>
+        <span class="chip">Cloud Deployment</span>
+        <span class="chip">Linux</span>
+        <span class="chip">Server Config</span>
+      </div>
+    </div>
+
+    <div class="glass-card skill-block">
+      <div class="skill-head">
+        <div class="skill-icon">⚙</div>
+        <h3>Systems &amp; Workflow</h3>
+      </div>
+      <div class="chips">
+        <span class="chip">CMS</span>
+        <span class="chip">LMS</span>
+        <span class="chip">SIS</span>
+        <span class="chip">Git &amp; GitHub</span>
+        <span class="chip">MS Office</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certifications -->
+  <div class="cert-row">
+    <h3 class="cert-title">Professional Certifications</h3>
+    <div class="cert-grid">
+      <div class="cert-card glass tilt">
+        <div class="cert-icon">📡</div>
+        <span>HCIA Datacom</span>
+      </div>
+      <div class="cert-card glass tilt">
+        <div class="cert-icon">🤖</div>
+        <span>HCIA Artificial Intelligence</span>
+      </div>
+      <div class="cert-card glass tilt">
+        <div class="cert-icon">🌐</div>
+        <span>HCIA Internet of Things</span>
+      </div>
+      <div class="cert-card glass tilt">
+        <div class="cert-icon">🔀</div>
+        <span>HCIA Routing &amp; Switching</span>
+      </div>
+      <div class="cert-card glass tilt">
+        <div class="cert-icon">📶</div>
+        <span>HCIA 5G</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="contact-card glass-card">
+    <span class="eyebrow">05 — Contact</span>
+    <h2 class="section-title">Let's build something <em>great.</em></h2>
+    <p class="contact-sub">
+      I'm open to engineering roles, AI projects, and meaningful collaborations.
+      The fastest way to reach me is by email.
+    </p>
+
+    <div class="contact-actions">
+      <a href="mailto:bashar.th101@gmail.com" class="btn btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        bashar.th101@gmail.com
+      </a>
+      <a href="tel:+97333850446" class="btn btn-ghost glass">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +973 3385 0446
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>© 2026 Bashar Thamer Almashhadany — Built with care.</div>
+    <div class="footer-links">
+      <a href="mailto:bashar.th101@gmail.com">Email</a>
+      <a href="tel:+97333850446">Phone</a>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

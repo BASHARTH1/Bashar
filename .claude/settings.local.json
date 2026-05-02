@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\GulfUniversity\\\\CV *)",
+      "PowerShell(Start-Process \"C:\\\\GulfUniversity\\\\CV\\\\index.html\")"
+    ]
+  }
+}
